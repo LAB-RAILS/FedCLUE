@@ -98,3 +98,7 @@ Run seeds 13, 17 and 21 separately. The split holds out `--query` items and trai
 ## Inference
 
 Call `model(queries, gallery, m)` with nonempty, L2-normalized float32 tensors of shapes `[Q,D]` and `[G,D]` on the model device. Use `m=0` for image-to-text or `m=1` for text-to-image. The output contains zero-based gallery indices of shape `[Q, min(200,G)]`.
+
+## License
+
+The original FedCLUE code and documentation are available under the [MIT License](LICENSE). Third-party datasets and pretrained models remain subject to their respective terms.

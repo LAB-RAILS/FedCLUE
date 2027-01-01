@@ -89,7 +89,7 @@ parents = [groups[i] for i in mir]  # Use nus for NUS-WIDE.
 
 ## Paper settings
 
-Run seeds 13, 17 and 21 separately. The split holds out `--query` items and trains on the first `--train` labeled items in the shuffled gallery.
+The split holds out `--query` items and trains on the first `--train` labeled items in the shuffled gallery.
 
 - The split assigns training rows to ten clients by their rarest positive label with Dirichlet concentration 0.3. Clients 4 and 8 see only images, 3 and 9 see only text, and the other six are paired. Clients 1, 4 and 7 see parent labels only. IDs start at zero.
 - The editor trains for 12 rounds. For the next 88 rounds, fine-labeled paired clients exclude up to 20% of local rows from scalar fitting and mine close pairs in bands of width 0.01. Coarse-labeled paired clients reuse triplets with absolute base margins below 0.01.
